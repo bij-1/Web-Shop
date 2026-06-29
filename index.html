@@ -3,139 +3,143 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Maison Atelier</title>
-    <meta name="description" content="Luxury e-commerce showcase in a premium editorial style." />
+    <title>Atelier Noir</title>
+    <meta name="description" content="Ultra-premium dark e-commerce template with luxury and tech-inspired aesthetics." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <input type="checkbox" id="bag-toggle" class="bag-toggle" />
+    <div class="page-shell">
+      <header class="pill-header">
+        <a href="#" class="logo">A•N</a>
 
-    <header class="site-header">
-      <div class="container header-row">
-        <a href="#" class="brand">MAISON ATELIER</a>
-
-        <nav class="site-nav" aria-label="Main navigation">
-          <a href="#collections">COLLECTIONS</a>
-          <a href="#editorial">EDITORIAL</a>
-          <a href="#shop">THE SHOP</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#collections">Collections</a>
+          <a href="#editorial">Editorial</a>
+          <a href="#journal">Journal</a>
         </nav>
 
-        <label for="bag-toggle" class="bag-button" aria-label="Open shopping bag">
-          <span>👜</span>
-          <span class="bag-count">2</span>
-        </label>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero" id="editorial">
-        <div class="hero-backdrop" aria-hidden="true"></div>
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <p class="eyebrow">Spring / Summer 2026</p>
-            <h1>Quiet luxury, sculpted for the modern wardrobe.</h1>
-            <p class="lead">
-              Essential silhouettes, rich texture, and timeless restraint. Designed for those who prefer depth over distraction.
-            </p>
-            <a href="#shop" class="underlined-link">Explore the Collection</a>
-          </div>
+        <div class="header-actions">
+          <label class="search-pill" for="search">
+            <span>⌕</span>
+            <input id="search" type="search" placeholder="Search" />
+          </label>
+          <a href="#" class="icon-link" aria-label="Wishlist">♡</a>
+          <a href="#" class="icon-link" aria-label="Shopping bag">👜</a>
         </div>
-      </section>
+      </header>
 
-      <section class="catalog" id="shop">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow">Selected objects</p>
-            <h2>Curated for the private wardrobe.</h2>
+      <main>
+        <section class="hero-card" id="editorial">
+          <div class="hero-content">
+            <p class="eyebrow">Limited release / 2026</p>
+            <h1>Engineered calm for the modern collector.</h1>
+            <p class="hero-copy">
+              A refined capsule of sculptural essentials, elevated through shadow, light, and precision craftsmanship.
+            </p>
+            <div class="hero-actions">
+              <a href="#collections" class="btn btn-solid">Discover Now</a>
+              <a href="#journal" class="btn btn-outline">View Journal</a>
+            </div>
+            <div class="hero-footer">
+              <span>Premium Quality</span>
+              <span>Worldwide Shipping</span>
+              <span>Secure Checkout</span>
+            </div>
           </div>
+        </section>
 
+        <section class="category-section" id="collections">
+          <div class="section-heading">
+            <p class="eyebrow">Curated worlds</p>
+            <h2>Choose your atmosphere.</h2>
+          </div>
+          <div class="category-grid">
+            <article class="category-card app">
+              <div class="card-overlay">
+                <h3>Apparel</h3>
+              </div>
+            </article>
+            <article class="category-card tech">
+              <div class="card-overlay">
+                <h3>Tech</h3>
+              </div>
+            </article>
+            <article class="category-card essentials">
+              <div class="card-overlay">
+                <h3>Essentials</h3>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="products-section" id="shop">
+          <div class="section-heading">
+            <p class="eyebrow">Featured objects</p>
+            <h2>Selected for the discerning eye.</h2>
+          </div>
           <div class="product-grid">
             <article class="product-card">
-              <div class="product-image-wrap">
-                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Structured ivory coat" />
-              </div>
-              <div class="product-meta">
-                <h3>Structured Ivory Coat</h3>
-                <p>$1,480</p>
-              </div>
-            </article>
-
-            <article class="product-card">
-              <div class="product-image-wrap">
-                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80" alt="Tailored black blouse" />
-              </div>
-              <div class="product-meta">
-                <h3>Tailored Black Blouse</h3>
-                <p>$760</p>
+              <span class="status-badge">New</span>
+              <div class="product-image image-one"></div>
+              <div class="product-copy">
+                <h3>Halo Shell Jacket</h3>
+                <p>$1,280</p>
               </div>
             </article>
 
             <article class="product-card">
-              <div class="product-image-wrap">
-                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=80" alt="Leather tote bag" />
-              </div>
-              <div class="product-meta">
-                <h3>Leather Tote Bag</h3>
-                <p>$980</p>
+              <span class="status-badge">-20%</span>
+              <div class="product-image image-two"></div>
+              <div class="product-copy">
+                <h3>Nova Tote</h3>
+                <p>$640</p>
               </div>
             </article>
 
             <article class="product-card">
-              <div class="product-image-wrap">
-                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="Minimal heel shoe" />
+              <span class="status-badge">Limited</span>
+              <div class="product-image image-three"></div>
+              <div class="product-copy">
+                <h3>Orbit Headset</h3>
+                <p>$890</p>
               </div>
-              <div class="product-meta">
-                <h3>Minimal Heel</h3>
-                <p>$690</p>
+            </article>
+
+            <article class="product-card">
+              <span class="status-badge">New</span>
+              <div class="product-image image-four"></div>
+              <div class="product-copy">
+                <h3>Signal Watch</h3>
+                <p>$740</p>
               </div>
             </article>
           </div>
-        </div>
-      </section>
-    </main>
+        </section>
 
-    <div class="overlay" aria-hidden="true"></div>
+        <section class="editorial-footer" id="journal">
+          <div class="footer-copy">
+            <p class="eyebrow">Studio philosophy</p>
+            <h2>Design is an atmosphere, not an ornament.</h2>
+            <a href="#" class="text-link">Read the journal →</a>
+          </div>
 
-    <aside class="bag-drawer" aria-label="Shopping bag drawer">
-      <label for="bag-toggle" class="drawer-close" aria-label="Close shopping bag">×</label>
-      <div class="drawer-inner">
-        <div>
-          <p class="eyebrow">Order summary</p>
-          <h2>Your bag</h2>
-        </div>
-
-        <div class="drawer-items">
-          <div class="drawer-item">
-            <div>
-              <strong>Structured Ivory Coat</strong>
-              <p>1 × $1,480</p>
+          <div class="newsletter-box">
+            <p class="eyebrow">Stay informed</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Email address" />
+              <button type="submit">Join</button>
+            </form>
+            <div class="payments">
+              <span>Visa</span>
+              <span>Mastercard</span>
+              <span>PayPal</span>
             </div>
-            <span>$1,480</span>
           </div>
-
-          <div class="drawer-item">
-            <div>
-              <strong>Leather Tote Bag</strong>
-              <p>1 × $980</p>
-            </div>
-            <span>$980</span>
-          </div>
-        </div>
-
-        <div class="drawer-footer">
-          <div class="drawer-total">
-            <span>Total</span>
-            <strong>$2,460</strong>
-          </div>
-          <a href="#" class="checkout-btn">Proceed to Checkout</a>
-        </div>
-      </div>
-    </aside>
+        </section>
+      </main>
+    </div>
   </body>
 </html>
