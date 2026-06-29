@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pure CSS Shop Template</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="#">Schablone Shop</a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="cart-area">
+        <input type="checkbox" id="cart-toggle" />
+        <label for="cart-toggle" class="cart-button" aria-hidden="true">
+          <span class="icon">🛒</span>
+          <span class="badge">2</span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Curated Essentials</p>
+          <h1>Timeless pieces. Minimal design.</h1>
+          <p class="lead">Explore our carefully selected collection crafted for daily modern living.</p>
+          <a href="#shop" class="btn cta">Shop Now</a>
+        </div>
+        <figure class="hero-image" aria-hidden="true">
+          <img src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80" alt="Hero image" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="catalog" id="shop">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">Featured</p>
+          <h2>Popular picks</h2>
+        </header>
+
+        <div class="grid">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1520962910883-99f9b1f7c8b2?auto=format&fit=crop&w=800&q=80" alt="Product 1" />
+            <div class="card-body">
+              <span class="tag">Apparel</span>
+              <h3 class="title">Nordic Knit Sweater</h3>
+              <div class="card-foot">
+                <span class="price">$89</span>
+                <button class="btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="Product 2" />
+            <div class="card-body">
+              <span class="tag">Accessories</span>
+              <h3 class="title">Sleek Leather Tote</h3>
+              <div class="card-foot">
+                <span class="price">$129</span>
+                <button class="btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1519741496010-95fe8a48a33a?auto=format&fit=crop&w=800&q=80" alt="Product 3" />
+            <div class="card-body">
+              <span class="tag">Footwear</span>
+              <h3 class="title">City Runner Sneakers</h3>
+              <div class="card-foot">
+                <span class="price">$98</span>
+                <button class="btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1518183214770-9cffbec72538?auto=format&fit=crop&w=800&q=80" alt="Product 4" />
+            <div class="card-body">
+              <span class="tag">Gear</span>
+              <h3 class="title">Modern Travel Backpack</h3>
+              <div class="card-foot">
+                <span class="price">$145</span>
+                <button class="btn">Add to Cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-drawer" aria-hidden="true">
+    <label for="cart-toggle" class="drawer-close" aria-hidden="true">✕</label>
+    <div class="drawer-inner">
+      <header class="drawer-head">
+        <p class="section-label">Your cart</p>
+        <h3>Shopping bag</h3>
+      </header>
+
+      <div class="drawer-items">
+        <div class="drawer-item">
+          <div class="meta">
+            <strong>Nordic Knit Sweater</strong>
+            <span class="muted">Apparel • 1 ×</span>
+          </div>
+          <div class="price">$89</div>
+        </div>
+
+        <div class="drawer-item">
+          <div class="meta">
+            <strong>Sleek Leather Tote</strong>
+            <span class="muted">Accessories • 1 ×</span>
+          </div>
+          <div class="price">$129</div>
+        </div>
+      </div>
+
+      <div class="drawer-foot">
+        <div class="total-line">
+          <span>Total</span>
+          <strong>$218</strong>
+        </div>
+        <button class="btn primary">Checkout</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="overlay" aria-hidden="true"></div>
+</body>
+</html>
