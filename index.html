@@ -24,10 +24,11 @@
         <div class="header-actions">
           <label class="search-pill" for="search">
             <span>⌕</span>
-            <input id="search" type="search" placeholder="Search" />
+            <input id="search" type="search" placeholder="Search products..." />
           </label>
-          <a href="#" class="icon-link" aria-label="Wishlist">♡</a>
-          <a href="#" class="icon-link" aria-label="Shopping bag">👜</a>
+          <button class="icon-link wishlist-btn" aria-label="Wishlist" title="Wishlist">♡</button>
+          <button class="icon-link cart-btn" aria-label="Shopping bag" title="Shopping bag">👜</button>
+          <span class="cart-badge" id="cart-count">0</span>
         </div>
       </header>
 
@@ -80,41 +81,49 @@
             <p class="eyebrow">Featured objects</p>
             <h2>Selected for the discerning eye.</h2>
           </div>
-          <div class="product-grid">
-            <article class="product-card">
+          <div class="product-grid" id="product-grid">
+            <article class="product-card" data-product-id="1" data-product-name="Halo Shell Jacket" data-product-price="1280">
               <span class="status-badge">New</span>
+              <button class="wishlist-heart" aria-label="Add to wishlist">♡</button>
               <div class="product-image image-one"></div>
               <div class="product-copy">
                 <h3>Halo Shell Jacket</h3>
                 <p>$1,280</p>
               </div>
+              <button class="product-btn">Add to Cart</button>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" data-product-id="2" data-product-name="Nova Tote" data-product-price="640">
               <span class="status-badge">-20%</span>
+              <button class="wishlist-heart" aria-label="Add to wishlist">♡</button>
               <div class="product-image image-two"></div>
               <div class="product-copy">
                 <h3>Nova Tote</h3>
                 <p>$640</p>
               </div>
+              <button class="product-btn">Add to Cart</button>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" data-product-id="3" data-product-name="Orbit Headset" data-product-price="890">
               <span class="status-badge">Limited</span>
+              <button class="wishlist-heart" aria-label="Add to wishlist">♡</button>
               <div class="product-image image-three"></div>
               <div class="product-copy">
                 <h3>Orbit Headset</h3>
                 <p>$890</p>
               </div>
+              <button class="product-btn">Add to Cart</button>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" data-product-id="4" data-product-name="Signal Watch" data-product-price="740">
               <span class="status-badge">New</span>
+              <button class="wishlist-heart" aria-label="Add to wishlist">♡</button>
               <div class="product-image image-four"></div>
               <div class="product-copy">
                 <h3>Signal Watch</h3>
                 <p>$740</p>
               </div>
+              <button class="product-btn">Add to Cart</button>
             </article>
           </div>
         </section>
@@ -141,5 +150,24 @@
         </section>
       </main>
     </div>
+
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+      <div class="drawer-header">
+        <h2>Your Bag</h2>
+        <button class="drawer-close" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items-container" id="cart-items"></div>
+      <div class="drawer-footer">
+        <div class="cart-summary">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </aside>
+
+    <script src="script.js"></script>
   </body>
 </html>
